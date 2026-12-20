@@ -14,7 +14,8 @@
       "source-layer": "building",
       "layout": {
         "fill-extrusion-roof-shape": "gabled",
-        "fill-extrusion-roof-direction": 90
+        "fill-extrusion-roof-direction": 90,
+        "fill-extrusion-roof-orientation": "across"
       },
       "paint": {
         "fill-extrusion-height": 20,
@@ -29,7 +30,8 @@
       "source-layer": "building",
       "layout": {
         "fill-extrusion-roof-shape": ["get", "roof_shape"],
-        "fill-extrusion-roof-direction": ["to-number", ["get", "roof_direction"]]
+        "fill-extrusion-roof-direction": ["to-number", ["get", "roof_direction"]],
+        "fill-extrusion-roof-orientation": ["get", "roof_orientation"]
       },
       "paint": {
         "fill-extrusion-height": ["get", "height"],
@@ -94,6 +96,24 @@
       "source-layer": "building",
       "layout": {
         "fill-extrusion-roof-shape": ["feature-state", "roof_shape"]
+      }
+    },
+    {
+      "id": "unknown-roof-orientation",
+      "type": "fill-extrusion",
+      "source": "vector",
+      "source-layer": "building",
+      "layout": {
+        "fill-extrusion-roof-orientation": "diagonal"
+      }
+    },
+    {
+      "id": "feature-state-in-layout-roof-orientation",
+      "type": "fill-extrusion",
+      "source": "vector",
+      "source-layer": "building",
+      "layout": {
+        "fill-extrusion-roof-orientation": ["feature-state", "roof_orientation"]
       }
     }
   ]
