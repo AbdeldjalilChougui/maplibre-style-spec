@@ -2,6 +2,7 @@
 ### ✨ Features and improvements
 - _...Add new stuff here..._
 - Add `fill-extrusion-roof-orientation` (`along` / `across`) layout property for orienting pitched roofs relative to the building footprint when `fill-extrusion-roof-direction` is omitted ([#2084](https://github.com/maplibre/maplibre-style-spec/issues/2084)) (by [@sargunv](https://github.com/sargunv))
+- Add `side_hipped`, `side_half_hipped`, `double_saltbox`, `quadruple_saltbox`, `cone`, and `onion` values to `fill-extrusion-roof-shape` and clarify roof direction semantics ([#2058](https://github.com/maplibre/maplibre-style-spec/issues/2058)) (by [@sargunv](https://github.com/sargunv))
 - Add experimental `heightMode` to GeoJSON sources, so `line` layers can draw their Z coordinates as meters above the terrain or above zero ([#2077](https://github.com/maplibre/maplibre-style-spec/pull/2077)) (by [@lucaswoj](https://github.com/lucaswoj))
 
 ### 🐞 Bug fixes
